@@ -18,8 +18,8 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
       - name: Resolve and install project dependencies from source
@@ -50,7 +50,7 @@ jobs:
           gtiv --help
       - name: Set up Rust when the aggregation crate is present
         if: hashFiles('native/gtiv-three/Cargo.toml') != ''
-        uses: actions-rust-lang/setup-rust-toolchain@v1
+        uses: actions-rust-lang/setup-rust-toolchain@166cdcfd11aee3cb47222f9ddb555ce30ddb9659 # v1.17.0
         with:
           toolchain: stable
       - name: Check Rust formatting when the aggregation crate is present
@@ -162,7 +162,7 @@ jobs:
           )
           PY
       - name: Upload hosted package artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: package-artifacts-${{ matrix.os }}
           path: ci-artifacts/

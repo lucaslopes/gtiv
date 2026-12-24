@@ -3,7 +3,7 @@
 [![Package CI](https://github.com/lucaslopes/gtiv/actions/workflows/python-package.yml/badge.svg?branch=main)](https://github.com/lucaslopes/gtiv/actions/workflows/python-package.yml)
 [![Web visualization](https://github.com/lucaslopes/gtiv/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/lucaslopes/gtiv/actions/workflows/pages.yml)
 [![GitHub release](https://img.shields.io/github/v/release/lucaslopes/gtiv)](https://github.com/lucaslopes/gtiv/releases/latest)
-[![TestPyPI](https://img.shields.io/badge/TestPyPI-1.0.0-blue)](https://test.pypi.org/project/gtiv/1.0.0/)
+[![TestPyPI](https://img.shields.io/badge/TestPyPI-1.0.1-blue)](https://test.pypi.org/project/gtiv/1.0.1/)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-blue)](https://github.com/lucaslopes/gtiv/blob/main/pyproject.toml)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-orange)](LICENSE)
 
@@ -20,12 +20,12 @@ round-by-round tests compare the TypeScript model with the public Rust assembly.
 
 ## Installation
 
-Download the 1.0.0 release from TestPyPI. The second command resolves
+Download the 1.0.1 release from TestPyPI. The second command resolves
 dependencies from your usual Python package index.
 
 ```bash
-python -m pip download --index-url https://test.pypi.org/simple/ --no-deps --only-binary=:all: gtiv==1.0.0
-python -m pip install ./gtiv-1.0.0-py3-none-any.whl
+python -m pip download --index-url https://test.pypi.org/simple/ --no-deps --only-binary=:all: gtiv==1.0.1
+python -m pip install ./gtiv-1.0.1-py3-none-any.whl
 gtiv --help
 ```
 
